@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Gaurav 👋
 
-<!--
-**gauravgupta-cse/gauravgupta-cse** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+2nd-year CSE student at ABES Engineering College, Ghaziabad.
 
-Here are some ideas to get you started:
+## What I'm working on
+- DSA: solving problems on LeetCode (100+ solved)
+- AI/ML fundamentals, starting with Python
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Highlights
+- Team Hacknova cleared the internal round of Smart India Hackathon 2026 (RansomTrap, a ransomware-defense project)
+- 94.30 percentile in Naukri Campus Young Turks 2026 (Round 1, aptitude test)
+- 50-day coding streak on CodeChef
+
+## Find me
+- LinkedIn: https://www.linkedin.com/in/gaurav-gupta-b10698432/
+- LeetCode: https://leetcode.com/u/gaurav_codes01/
